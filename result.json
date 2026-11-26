@@ -1,0 +1,53 @@
+{
+    "latitude": 48.330402,
+    "longitude": 25.929647,
+    "generationtime_ms": 0.13387203216552734,
+    "utc_offset_seconds": 7200,
+    "timezone": "Europe/Kyiv",
+    "timezone_abbreviation": "GMT+2",
+    "elevation": 233.0,
+    "daily_units": {
+        "time": "iso8601",
+        "temperature_2m_max": "°C",
+        "temperature_2m_min": "°C",
+        "precipitation_sum": "mm"
+    },
+    "daily": {
+        "time": [
+            "2026-11-18",
+            "2026-11-19",
+            "2026-11-20",
+            "2026-11-21",
+            "2026-11-22",
+            "2026-11-23",
+            "2026-11-24"
+        ],
+        "temperature_2m_max": [
+            16.4,
+            14.8,
+            12.7,
+            9.5,
+            7.3,
+            2.3,
+            3.2
+        ],
+        "temperature_2m_min": [
+            6.9,
+            5.3,
+            4.1,
+            0.6,
+            -0.6,
+            -0.0,
+            0.1
+        ],
+        "precipitation_sum": [
+            1.6,
+            0.4,
+            8.3,
+            2.3,
+            0.0,
+            1.2,
+            2.1
+        ]
+    }
+}
